@@ -1,0 +1,11 @@
+Файл.система   Размер Использовано  Дост Использовано% Cмонтировано в
+tmpfs            3,1G         4,0M  3,0G            1% /run
+/dev/nvme0n1p5    92G          11G   77G           13% /
+tmpfs            7,6G            0  7,6G            0% /dev/shm
+efivarfs         128K          28K   96K           23% /sys/firmware/efi/efivars
+none             1,0M            0  1,0M            0% /run/credentials/systemd-journald.service
+none             1,0M            0  1,0M            0% /run/credentials/systemd-resolved.service
+tmpfs            7,6G         8,0K  7,6G            1% /tmp
+/dev/nvme0n1p1    96M          38M   59M           40% /boot/efi
+tmpfs            1,6G         120K  1,6G            1% /run/user/1000
+/dev/sda1        932G         429G  504G           46% /run/media/marat/Новый том
